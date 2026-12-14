@@ -1,27 +1,77 @@
-# LifeCycle
+# Lista de Compras
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.2.5.
+Aplicação web desenvolvida com **Angular** durante um curso da [Alura](https://www.alura.com.br/), com foco no estudo dos **ciclos de vida dos componentes (Lifecycle Hooks)**.
 
-## Development server
+O projeto permite gerenciar uma lista de compras, praticando conceitos fundamentais do Angular, como inicialização de componentes, detecção de mudanças, comunicação entre componentes e destruição de instâncias.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Adicionar itens à lista de compras.
+- Editar itens existentes.
+- Excluir itens individualmente.
+- Limpar toda a lista.
+- Armazenar os dados no navegador utilizando `localStorage`.
+- Registrar a data e o horário de criação de cada item.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Conceitos estudados
 
-## Build
+O principal objetivo do projeto é compreender o funcionamento dos ciclos de vida dos componentes no Angular, colocando em prática os seguintes hooks:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+| Lifecycle Hook | Aplicação no projeto |
+|---|---|
+| `ngOnInit` | Inicializa a lista de compras carregando os dados armazenados no serviço. |
+| `ngOnChanges` | Identifica alterações nas propriedades de entrada (`@Input`), permitindo carregar os dados de um item selecionado para edição. |
+| `ngDoCheck` | Acompanha os ciclos de detecção de mudanças e atualiza os dados armazenados no `localStorage`. |
+| `ngOnDestroy` | Identifica quando um componente de item é destruído, registrando o evento no console. |
 
-## Running unit tests
+Além dos Lifecycle Hooks, o projeto também trabalha com:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- Comunicação entre componentes utilizando `@Input`, `@Output` e `EventEmitter`.
+- Serviços e injeção de dependências.
+- Data Binding e Two-Way Data Binding (`[(ngModel)]`).
+- Diretivas estruturais (`*ngIf` e `*ngFor`).
+- Persistência de dados com `localStorage`.
 
-## Running end-to-end tests
+## Tecnologias utilizadas
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Angular 15
+- TypeScript
+- HTML5
+- CSS3
+- Font Awesome
 
-## Further help
+## Executando o projeto
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/pedrocassol/lista-de-compras.git
+```
+
+**2. Entre na pasta do projeto:**
+
+```bash
+cd lista-de-compras
+```
+
+**3. Instale as dependências:**
+
+```bash
+npm install
+```
+
+**4. Inicie o servidor de desenvolvimento:**
+
+```bash
+npm start
+```
+
+**5. Acesse a aplicação:**
+
+```text
+http://localhost:4200/
+```
+
+## Objetivo de aprendizagem
+
+Este projeto faz parte da minha jornada de estudos em desenvolvimento Front-End com Angular, servindo como exercício prático para compreender melhor o ciclo de vida dos componentes e como o framework gerencia suas inicializações, atualizações e destruições.
