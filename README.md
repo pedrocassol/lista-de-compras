@@ -71,7 +71,3 @@ npm start
 ```text
 http://localhost:4200/
 ```
-
-## Objetivo de aprendizagem
-
-Este projeto faz parte da minha jornada de estudos em desenvolvimento Front-End com Angular, servindo como exercício prático para compreender melhor o ciclo de vida dos componentes e como o framework gerencia suas inicializações, atualizações e destruições.
